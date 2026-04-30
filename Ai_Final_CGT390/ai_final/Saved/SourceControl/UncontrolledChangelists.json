@@ -1,0 +1,28 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"D:/Ai_Final_CGT390/ai_final/Content/AI_Guard/Blueprints/BP_Guard.uasset",
+				"D:/Ai_Final_CGT390/ai_final/Content/AI_Guard/Blueprints/BB_Guard.uasset",
+				"D:/Ai_Final_CGT390/ai_final/Content/AI_Guard/Blueprints/BT_Guard.uasset",
+				"D:/Ai_Final_CGT390/ai_final/Content/AI_Guard/Blueprints/AI_Controller.uasset",
+				"D:/Ai_Final_CGT390/ai_final/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/6/XY/VBYWJ18IYLOS7UM9LORRL0.uasset",
+				"D:/Ai_Final_CGT390/ai_final/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/0/0S/Z11OTL9LTLRGPGOUM3ZTZ3.uasset",
+				"D:/Ai_Final_CGT390/ai_final/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/A/4O/VNJUIM5ZRBTB5JXRUWOIIB.uasset",
+				"D:/Ai_Final_CGT390/ai_final/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset",
+				"D:/Ai_Final_CGT390/ai_final/Content/AI_Guard/Blueprints/tasks/BTTask_RoamAround.uasset",
+				"D:/Ai_Final_CGT390/ai_final/Content/AI_Guard/Blueprints/tasks/BTTask_ChasePlayer.uasset",
+				"D:/Ai_Final_CGT390/ai_final/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/D/AV/MCHECDEUU7W7XPIF6VBQP8.uasset",
+				"D:/Ai_Final_CGT390/ai_final/Content/AI_Guard/Blueprints/tasks/BTT_FindRandomLocation.uasset",
+				"D:/Ai_Final_CGT390/ai_final/Content/AI_Guard/Blueprints/tasks/BTT_RoamAround.uasset",
+				"D:/Ai_Final_CGT390/ai_final/Content/AI_Guard/Blueprints/BTT_ChasePlayer.uasset",
+				"D:/Ai_Final_CGT390/ai_final/Content/AI_Guard/Blueprints/BTT_FindRandomPatrol.uasset",
+				"D:/Ai_Final_CGT390/ai_final/Content/ThirdPerson/Blueprints/BP_Guard.uasset",
+				"D:/Ai_Final_CGT390/ai_final/Content/AI_Guard/BP_Guard.uasset"
+			]
+		}
+	]
+}
